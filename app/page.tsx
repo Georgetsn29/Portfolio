@@ -62,8 +62,6 @@ const techStackData = [
     items: [
       { name: "Node.js", url: "/Portfolio/img/backend/Node.webp" },
       { name: "Express.js", url: "/Portfolio/img/backend/Express.webp" },
-      { name: "PHP", url: "/Portfolio/img/backend/PHP.webp" },
-      { name: "Laravel", url: "/Portfolio/img/backend/Laravel.webp" },
       { name: "MongoDB", url: "/Portfolio/img/backend/MongoDB.webp" },
       { name: "MySQL", url: "/Portfolio/img/backend/MySQL.webp" },
       { name: "Supabase", url: "/Portfolio/img/backend/Supabase.webp" },
@@ -84,6 +82,8 @@ const techStackData = [
   {
     category: "Studying",
     items: [
+      { name: "PHP", url: "/Portfolio/img/backend/PHP.webp" },
+      { name: "Laravel", url: "/Portfolio/img/backend/Laravel.webp" },
       { name: "Hono", url: "/Portfolio/img/studying/Hono.webp" },
       { name: "Flutter", url: "/Portfolio/img/studying/Flutter.webp" },
     ],
